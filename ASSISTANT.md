@@ -3,7 +3,7 @@
 Energy · Maintenance · Insurance · Resale. Prelaunch portrait talking-head demo. Feedback welcome.
 
 Template & full download: https://motiongit.com/@adunext/industry-cars-ownership-costs
-Version: 1.0.5
+Version: 1.0.6
 Demo available. Check the official page for current download availability.
 
 ## Technical reference
